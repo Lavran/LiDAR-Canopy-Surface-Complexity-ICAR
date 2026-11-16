@@ -18,7 +18,7 @@ RES_1    = 1.0           # canopy height model resolution (m)
 
 # Neighbour distance for the areal spatial model and for Moran's I. 45 m is queen
 # contiguity on a 30 m lattice (rook + diagonal). Used by 06 (connected-component
-# filter), 07 and 09 (Moran's I), 08 (ICAR graph) and 11 (neighbour pairs at tile
+# filter), 07 and 09 (Moran's I), 08 (ICAR graph) and 10 (neighbour pairs at tile
 # seams) -- keep them on one definition.
 NEIGHBOUR_DIST = 45.0
 
